@@ -1,0 +1,22 @@
+{
+  "channel": {
+    "id": 3108164,
+    "name": "ExploringThingSpeak",
+    "description": "Aqui vamos a probar como funciona esta cosita bien padre asi bien genial uwU",
+    "latitude": "0.0",
+    "longitude": "0.0",
+    "field1": "Wallet",
+    "field2": "Keys",
+    "created_at": "2025-10-09T15:39:55Z",
+    "updated_at": "2025-11-25T21:52:14Z",
+    "last_entry_id": 314
+  },
+  "feeds": [
+    {
+      "created_at": "2025-11-25T22:08:16Z",
+      "entry_id": 314,
+      "field1": "1",
+      "field2": null
+    }
+  ]
+}
